@@ -1,4 +1,4 @@
-# Bread at Six
+# Furnace at Six
 
 A FluffVN visual novel in development, built on Ren'Py with the FluffVN engine layer.
 
