@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u516d\u70b9\u5f00\u7089 \u00b7 Furnace at Six",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "furnaceatsix",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/FurnaceAtSix-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u516d\u70b9\u5f00\u7089 \u00b7 Furnace at Six",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.liudiankailu",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
